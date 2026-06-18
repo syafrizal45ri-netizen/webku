@@ -1,0 +1,101 @@
+body{
+
+font-family:Arial;
+
+background:
+linear-gradient(
+135deg,
+#0f172a,
+#1e293b
+);
+
+color:white;
+
+}
+
+.container{
+
+width:500px;
+
+margin:auto;
+
+margin-top:50px;
+
+padding:30px;
+
+background:#ffffff15;
+
+border-radius:20px;
+
+backdrop-filter:blur(10px);
+
+}
+
+input,
+select,
+button{
+
+width:100%;
+
+padding:12px;
+
+margin-top:10px;
+
+border:none;
+
+border-radius:10px;
+
+}
+
+button{
+
+background:#22c55e;
+
+color:white;
+
+cursor:pointer;
+
+}
+
+button:hover{
+
+background:#16a34a;
+
+}
+
+/* Tambahkan ini di bagian bawah file CSS kamu */
+
+h1, h2, h3 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* Mengatur warna teks label harga agar lebih menonjol */
+h3 span {
+  color: #22c55e; 
+}
+
+/* Mengatur gaya link (Daftar, Login Admin, Pembayaran) */
+a {
+  color: #38bdf8;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 15px;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+p {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+/* Mengatur posisi barcode QRIS agar pas di tengah */
+img {
+  display: block;
+  margin: 15px auto;
+  border-radius: 10px;
+}

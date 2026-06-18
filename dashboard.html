@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+<meta charset="UTF-8">
+
+<title>Booking PlayStation</title>
+
+<link rel="stylesheet"
+href="css/style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Booking PS3 & PS4</h1>
+
+<form id="bookingForm">
+
+<select id="konsol">
+
+<option value="PS3">
+PS3 - Rp15.000/Jam
+</option>
+
+<option value="PS4">
+PS4 - Rp25.000/Jam
+</option>
+
+</select>
+
+<input type="date"
+id="tanggal"
+required>
+
+<input type="time"
+id="jam"
+required>
+
+<input
+type="number"
+id="durasi"
+placeholder="Durasi"
+required>
+
+<input
+type="number"
+id="pemain"
+placeholder="Jumlah Pemain"
+required>
+
+<h3>
+Harga:
+Rp <span id="harga">0</span>
+</h3>
+
+<button>
+Booking
+</button>
+
+</form>
+
+<a href="pembayaran.html">
+Pembayaran
+</a>
+
+</div>
+
+<script type="module" src="js/dashboard.js"></script>
+
+</body>
+</html>
